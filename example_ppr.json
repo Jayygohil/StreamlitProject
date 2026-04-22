@@ -1,0 +1,302 @@
+{
+  "nodes": [
+    {
+      "id": "prod-a",
+      "type": "product",
+      "data": {
+        "label": "Workpiece A (Small)",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "Height",
+                "target_value": 50,
+                "min_value": 45,
+                "max_value": 55,
+                "unit": "mm"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "prod-b",
+      "type": "product",
+      "data": {
+        "label": "Workpiece B (Tall)",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "Height",
+                "target_value": 120,
+                "min_value": 110,
+                "max_value": 130,
+                "unit": "mm"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "proc-conv-fwd",
+      "type": "process",
+      "data": {
+        "label": "Conveyor Forward Transport"
+      }
+    },
+    {
+      "id": "proc-conv-bwd",
+      "type": "process",
+      "data": {
+        "label": "Conveyor Backward Transport"
+      }
+    },
+    {
+      "id": "proc-tt-left",
+      "type": "process",
+      "data": {
+        "label": "Turntable Route Left"
+      }
+    },
+    {
+      "id": "proc-tt-right",
+      "type": "process",
+      "data": {
+        "label": "Turntable Route Right"
+      }
+    },
+    {
+      "id": "proc-mach-a",
+      "type": "process",
+      "data": {
+        "label": "Machine Workpiece A"
+      }
+    },
+    {
+      "id": "proc-mach-b",
+      "type": "process",
+      "data": {
+        "label": "Machine Workpiece B"
+      }
+    },
+    {
+      "id": "res-conv1",
+      "type": "resource",
+      "data": {
+        "label": "Conveyor Belt 1",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "Belt Speed",
+                "target_value": 0.5,
+                "min_value": 0.1,
+                "max_value": 1.0,
+                "unit": "m/s"
+              }
+            },
+            "Electric view": {
+              "properties": {
+                "name": "Motor Voltage",
+                "target_value": 24,
+                "min_value": 22,
+                "max_value": 26,
+                "unit": "V"
+              }
+            },
+            "Sustainability view": {
+              "properties": {
+                "name": "Power Consumption",
+                "target_value": 150,
+                "min_value": 100,
+                "max_value": 200,
+                "unit": "W"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "res-conv2",
+      "type": "resource",
+      "data": {
+        "label": "Conveyor Belt 2",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "Belt Speed",
+                "target_value": 0.5,
+                "min_value": 0.1,
+                "max_value": 1.0,
+                "unit": "m/s"
+              }
+            },
+            "Electric view": {
+              "properties": {
+                "name": "Motor Voltage",
+                "target_value": 24,
+                "min_value": 22,
+                "max_value": 26,
+                "unit": "V"
+              }
+            },
+            "Sustainability view": {
+              "properties": {
+                "name": "Power Consumption",
+                "target_value": 150,
+                "min_value": 100,
+                "max_value": 200,
+                "unit": "W"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "res-turntable",
+      "type": "resource",
+      "data": {
+        "label": "Turntable",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "Rotation Speed",
+                "target_value": 90,
+                "min_value": 30,
+                "max_value": 180,
+                "unit": "deg/s"
+              }
+            },
+            "Mechanic view": {
+              "properties": {
+                "name": "Max Load",
+                "target_value": 5,
+                "min_value": 0,
+                "max_value": 10,
+                "unit": "kg"
+              }
+            },
+            "Electric view": {
+              "properties": {
+                "name": "Motor Voltage",
+                "target_value": 24,
+                "min_value": 22,
+                "max_value": 26,
+                "unit": "V"
+              }
+            },
+            "Automation view": {
+              "properties": {
+                "name": "Decision Signal",
+                "target_value": 1,
+                "min_value": 0,
+                "max_value": 1,
+                "unit": "digital"
+              }
+            },
+            "Sustainability view": {
+              "properties": {
+                "name": "Power Consumption",
+                "target_value": 200,
+                "min_value": 150,
+                "max_value": 300,
+                "unit": "W"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "res-machine",
+      "type": "resource",
+      "data": {
+        "label": "Machining Tower",
+        "props": {
+          "views": {
+            "Basic engineering view": {
+              "properties": {
+                "name": "OEE",
+                "target_value": 85,
+                "min_value": 70,
+                "max_value": 100,
+                "unit": "%"
+              }
+            },
+            "Mechanic view": {
+              "properties": {
+                "name": "Drill Depth",
+                "target_value": 30,
+                "min_value": 20,
+                "max_value": 60,
+                "unit": "mm"
+              }
+            },
+            "Electric view": {
+              "properties": {
+                "name": "Motor Voltage",
+                "target_value": 230,
+                "min_value": 220,
+                "max_value": 240,
+                "unit": "V"
+              }
+            },
+            "Automation view": {
+              "properties": {
+                "name": "Cycle Time",
+                "target_value": 15,
+                "min_value": 10,
+                "max_value": 30,
+                "unit": "s"
+              }
+            },
+            "Sustainability view": {
+              "properties": {
+                "name": "CO2 Emission",
+                "target_value": 2.5,
+                "min_value": 0,
+                "max_value": 5.0,
+                "unit": "kg/h"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e01", "source": "prod-a", "target": "proc-conv-fwd",  "label": "Input for" },
+    { "id": "e02", "source": "prod-b", "target": "proc-conv-fwd",  "label": "Input for" },
+    { "id": "e03", "source": "prod-a", "target": "proc-tt-left",   "label": "Input for" },
+    { "id": "e04", "source": "prod-b", "target": "proc-tt-right",  "label": "Input for" },
+    { "id": "e05", "source": "prod-a", "target": "proc-mach-a",    "label": "Input for" },
+    { "id": "e06", "source": "prod-b", "target": "proc-mach-b",    "label": "Input for" },
+
+    { "id": "e07", "source": "proc-conv-fwd",  "target": "prod-a", "label": "Outputs" },
+    { "id": "e08", "source": "proc-conv-fwd",  "target": "prod-b", "label": "Outputs" },
+    { "id": "e09", "source": "proc-tt-left",   "target": "prod-a", "label": "Outputs" },
+    { "id": "e10", "source": "proc-tt-right",  "target": "prod-b", "label": "Outputs" },
+    { "id": "e11", "source": "proc-mach-a",    "target": "prod-a", "label": "Outputs" },
+    { "id": "e12", "source": "proc-mach-b",    "target": "prod-b", "label": "Outputs" },
+
+    { "id": "e13", "source": "proc-conv-fwd",  "target": "res-conv1",     "label": "Executed by" },
+    { "id": "e14", "source": "proc-conv-bwd",  "target": "res-conv1",     "label": "Executed by" },
+    { "id": "e15", "source": "proc-conv-fwd",  "target": "res-conv2",     "label": "Executed by" },
+    { "id": "e16", "source": "proc-conv-bwd",  "target": "res-conv2",     "label": "Executed by" },
+    { "id": "e17", "source": "proc-tt-left",   "target": "res-turntable", "label": "Executed by" },
+    { "id": "e18", "source": "proc-tt-right",  "target": "res-turntable", "label": "Executed by" },
+    { "id": "e19", "source": "proc-mach-a",    "target": "res-machine",   "label": "Executed by" },
+    { "id": "e20", "source": "proc-mach-b",    "target": "res-machine",   "label": "Executed by" },
+
+    { "id": "e21", "source": "res-conv1",     "target": "res-turntable", "label": "Connected to" },
+    { "id": "e22", "source": "res-turntable", "target": "res-conv2",     "label": "Connected to" },
+    { "id": "e23", "source": "res-turntable", "target": "res-machine",   "label": "Connected to" }
+  ]
+}
